@@ -12,10 +12,10 @@
   "homepage": "https://nikolays.github.io/PGSimCity/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/NikolayS/PGSimCity.git"
+    "url": "git+https://github.com/Kosar-Raimptech/query-skyline.git"
   },
   "bugs": {
-    "url": "https://github.com/NikolayS/PGSimCity/issues"
+    "url": "https://github.com/Kosar-Raimptech/query-skyline/issues"
   },
   "keywords": [
     "postgresql",
